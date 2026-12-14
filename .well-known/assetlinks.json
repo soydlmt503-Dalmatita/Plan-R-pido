@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.workers.soydlmt503.planrapidosv.twa",
+        "sha256_cert_fingerprints": ["ED:17:16:2D:73:C3:92:D7:BA:41:F0:9E:13:D4:B5:36:00:BC:37:24:DC:27:95:42:0F:11:29:2C:37:F2:3B:B1"]
+      }
+    }]
